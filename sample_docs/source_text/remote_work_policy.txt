@@ -1,0 +1,30 @@
+Brightline Analytics - Remote and Hybrid Work Policy
+
+Purpose
+This policy sets out how employees of Brightline Analytics may work remotely while keeping client data secure and teams connected. It applies to all permanent and fixed-term employees.
+
+Eligibility
+Employees become eligible for hybrid work after completing their 3-month probation period. Hybrid work must be approved in writing by the employee's direct manager. Roles that require on-site equipment, such as data centre technicians, are not eligible.
+
+Working Arrangements
+Eligible employees may work remotely for up to 3 days per week. Tuesday and Wednesday are designated team days, when all staff are expected to work from the office. Employees must be reachable during core hours of 10:00 am to 3:00 pm.
+
+Equipment Allowance
+Each eligible employee receives a one-off home office equipment allowance of $500 to purchase items such as a monitor, chair or headset. Receipts must be submitted through the finance portal within 30 days of purchase. The company laptop remains company property and must be returned when employment ends.
+
+Information Security Requirements
+All remote work must be performed on a company-managed device. Employees must connect through the company VPN when accessing internal systems and must use multi-factor authentication (MFA) for all accounts. Public Wi-Fi may only be used together with the VPN. Client data must never be stored on personal devices or personal cloud storage. Security incidents, including lost devices or suspected phishing emails, must be reported to the IT Service Desk within 1 hour.
+
+Leave Entitlements
+Full-time employees receive 20 days of annual leave and 10 days of personal (sick) leave per year. Remote work cannot be used in place of sick leave; employees who are unwell should take personal leave.
+
+Review
+This policy is reviewed every 12 months by the People and Culture team. Questions should be directed to hr@brightline.example.
+
+Summary Table
+Item | Rule
+Eligibility | After 3-month probation, with manager approval
+Remote days | Up to 3 days per week
+Team days | Tuesday and Wednesday in the office
+Equipment allowance | $500 one-off, receipts within 30 days
+Security | Company device, VPN, MFA, report incidents within 1 hour

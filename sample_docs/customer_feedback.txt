@@ -1,0 +1,14 @@
+BeanBox Café App - Customer Feedback Export (November 2026)
+
+Review 1: I love the new ordering app! My coffee is ready when I arrive and the loyalty points are a great bonus.
+Review 2: The app keeps crashing when I try to pay with Apple Pay. Really frustrating, I had to cancel my order twice.
+Review 3: Staff are always friendly and the oat latte is excellent. Highly recommend the Oakleigh store.
+Review 4: Delivery took over an hour and my drink arrived cold. Very disappointed with the service.
+Review 5: The menu is easy to browse and the photos are helpful.
+Review 6: Prices went up again this month. The coffee is good but it is getting too expensive for students.
+Review 7: Fantastic customer support, they refunded my missing order within minutes. Thank you!
+Review 8: The login code never arrives by SMS, so I cannot access my account. Terrible experience.
+Review 9: Pickup was quick and the barista remembered my usual order, which was a lovely touch.
+Review 10: The new dark mode looks great and the app feels much faster after the update.
+Review 11: I was charged twice for one order and nobody has replied to my email yet.
+Review 12: Good value lunch deals on weekdays, the chicken wrap is delicious.

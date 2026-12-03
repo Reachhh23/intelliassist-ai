@@ -1,0 +1,19 @@
+Introduction to Cyber Security - Lecture Notes (Week 3)
+
+The CIA Triad
+The CIA triad is the foundation of information security. Confidentiality means that information is only accessible to people who are authorised to see it. Integrity means that information is accurate and has not been altered by unauthorised parties. Availability means that systems and data are accessible to authorised users when they are needed. Security controls are usually designed to protect one or more parts of the triad.
+
+Phishing
+Phishing is a social engineering attack in which an attacker sends a fraudulent message that pretends to come from a trusted organisation. The goal is to trick the victim into revealing passwords, clicking a malicious link or opening an infected attachment. Spear phishing targets a specific person or organisation using personal details to appear convincing. Common warning signs include urgent language, mismatched sender addresses, unexpected attachments and requests for login details.
+
+Multi-Factor Authentication
+Multi-factor authentication (MFA) requires a user to provide two or more independent factors to log in. The factors are something you know (a password), something you have (a phone or security key) and something you are (a fingerprint or face scan). MFA greatly reduces the risk of account takeover, because a stolen password alone is not enough to sign in.
+
+Encryption
+Encryption converts readable plaintext into unreadable ciphertext using an algorithm and a key. Symmetric encryption uses the same secret key to encrypt and decrypt data; AES is the most widely used symmetric algorithm and is fast enough for large amounts of data. Asymmetric encryption uses a key pair: a public key to encrypt and a private key to decrypt; RSA is a well-known asymmetric algorithm. Asymmetric encryption is slower, so in practice protocols such as TLS use asymmetric encryption to exchange a symmetric session key, then use symmetric encryption for the rest of the session.
+
+Hashing
+A hash function maps data of any size to a fixed-size value called a digest. Hashing is one-way, which means the original data cannot be recovered from the digest. Passwords should be stored as salted hashes using a slow algorithm such as bcrypt or Argon2, never in plaintext.
+
+Week 3 Lab Task
+Students must configure MFA on a test account and capture a TLS handshake in Wireshark. The lab report is due at the end of Week 4.

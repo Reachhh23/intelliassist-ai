@@ -1,0 +1,20 @@
+[
+  {"question": "What is the penalty for submitting an assessment late?", "source": "student_handbook.pdf", "answer_keywords": ["10%"]},
+  {"question": "How long do I have to apply for special consideration?", "source": "student_handbook.pdf", "answer_keywords": ["5 working days"]},
+  {"question": "What mark range counts as a High Distinction?", "source": "student_handbook.pdf", "answer_keywords": ["80"]},
+  {"question": "How many days of extension can a course coordinator give?", "source": "student_handbook.pdf", "answer_keywords": ["7 days"]},
+  {"question": "When does the library close on weekends?", "source": "student_handbook.pdf", "answer_keywords": ["6:00 pm"]},
+  {"question": "Am I allowed to use generative AI tools for my assignments?", "source": "student_handbook.pdf", "answer_keywords": ["brainstorming"]},
+  {"question": "How many days per week can employees work from home?", "source": "remote_work_policy.docx", "answer_keywords": ["3 days"]},
+  {"question": "Which days must staff be in the office?", "source": "remote_work_policy.docx", "answer_keywords": ["Tuesday"]},
+  {"question": "How much money do employees get for home office equipment?", "source": "remote_work_policy.docx", "answer_keywords": ["$500"]},
+  {"question": "How quickly must a lost laptop be reported?", "source": "remote_work_policy.docx", "answer_keywords": ["1 hour"]},
+  {"question": "How much annual leave do full-time employees get?", "source": "remote_work_policy.docx", "answer_keywords": ["20 days"]},
+  {"question": "What does the integrity part of the CIA triad mean?", "source": "intro_to_cybersecurity_notes.txt", "answer_keywords": ["altered"]},
+  {"question": "Which algorithm is the most widely used symmetric cipher?", "source": "intro_to_cybersecurity_notes.txt", "answer_keywords": ["AES"]},
+  {"question": "How should passwords be stored?", "source": "intro_to_cybersecurity_notes.txt", "answer_keywords": ["salted"]},
+  {"question": "What are the three factors used in MFA?", "source": "intro_to_cybersecurity_notes.txt", "answer_keywords": ["something you"]},
+  {"question": "What problem do customers report with Apple Pay?", "source": "customer_feedback.txt", "answer_keywords": ["crashing"]},
+  {"question": "Who won the FIFA World Cup in 2022?", "source": null, "answer_keywords": []},
+  {"question": "What is the capital city of Brazil?", "source": null, "answer_keywords": []}
+]

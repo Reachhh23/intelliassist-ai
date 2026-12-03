@@ -1,0 +1,31 @@
+# Full install: BERT embeddings + transformer sentiment + OpenAI/Gemini support
+streamlit>=1.40
+python-dotenv>=1.0
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+
+# Document loading
+pypdf>=4.0
+python-docx>=1.1
+
+# LangChain + vector database
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-community>=0.4
+faiss-cpu>=1.8
+
+# Hugging Face (BERT-based sentence embeddings + DistilBERT sentiment)
+langchain-huggingface>=1.0
+sentence-transformers>=3.0
+transformers>=4.40
+
+# Sentiment fallback (no download needed)
+vaderSentiment>=3.3
+
+# Optional LLM providers (only used when you enter an API key)
+langchain-openai>=1.0
+langchain-google-genai>=4.0
+
+# Development
+pytest>=8.0
