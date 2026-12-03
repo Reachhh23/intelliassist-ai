@@ -56,6 +56,26 @@ class TfidfLsaEmbeddings(Embeddings):
         return self._encode([text])[0]
 
 
+class NamedEmbeddings(Embeddings):
+    """Wraps a LangChain embeddings model so the app can show its name.
+
+    (LangChain's HuggingFaceEmbeddings does not allow extra attributes,
+    so they live on this small wrapper instead.)
+    """
+
+    needs_fit = False
+
+    def __init__(self, inner: Embeddings, name: str):
+        self.inner = inner
+        self.name = name
+
+    def embed_documents(self, texts: list[str]) -> list[list[float]]:
+        return self.inner.embed_documents(texts)
+
+    def embed_query(self, text: str) -> list[float]:
+        return self.inner.embed_query(text)
+
+
 def _load_huggingface(model_name: str) -> Embeddings:
     try:
         from langchain_huggingface import HuggingFaceEmbeddings
@@ -67,9 +87,7 @@ def _load_huggingface(model_name: str) -> Embeddings:
         encode_kwargs={"normalize_embeddings": True},  # cosine similarity via inner product
     )
     emb.embed_query("warm-up")  # fail fast here if the model can't download
-    emb.needs_fit = False  # type: ignore[attr-defined]
-    emb.name = f"Hugging Face: {model_name.split('/')[-1]}"  # type: ignore[attr-defined]
-    return emb
+    return NamedEmbeddings(emb, f"Hugging Face: {model_name.split('/')[-1]}")
 
 
 def get_embeddings(backend: str = config.EMBEDDING_BACKEND,
